@@ -1,0 +1,1 @@
+export const mockVinyls=[{title:"Test Album",artist:"Test Artist"}];

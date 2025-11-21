@@ -1,0 +1,15 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Vinyl {
+  id        Int     @id @default(autoincrement())
+  title     String
+  artist    String
+  createdAt DateTime @default(now())
+}
